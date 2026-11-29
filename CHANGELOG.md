@@ -13,7 +13,7 @@ Reservado para alterações futuras, ainda não incluídas em um lançamento ide
 ### 2026-11-29 — Navegação dos resultados (melhoria 14.2)
 
 - Links numerados e grade responsiva alinhados ao estilo da metodologia; mantidos modo compacto, seção atual e ocultação de links indisponíveis.
-- Cache atualizado; testes de regressão pendentes.
+- Cache atualizado; doze testes de regressão aprovados pelo responsável, incluindo resultados históricos, navegação responsiva, foco, GitHub Actions e GitHub Pages. Melhoria 14.2 encerrada.
 
 ### 2026-11-29 — Navegação da metodologia (melhoria 14.1)
 
