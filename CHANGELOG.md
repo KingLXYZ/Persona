@@ -14,7 +14,7 @@ Reservado para alterações futuras, ainda não incluídas em um lançamento ide
 
 - Removidos 12 blocos associados a quatro classes sem referências textuais no HTML e JavaScript atuais.
 - Consolidadas regras da navegação rápida dos resultados e removida declaração mobile redundante de `flex-wrap`; alternativas `vh`/`svh` preservadas.
-- Cache dos estilos alterados incrementado. Testes de regressão pendentes.
+- Cache dos estilos alterados incrementado. Doze testes de regressão aprovados pelo responsável, incluindo navegação rápida, responsividade, QR Code, GitHub Actions e GitHub Pages. Correção 14 encerrada.
 
 ### 2026-11-29 — Imagem de compartilhamento (correção 13)
 
