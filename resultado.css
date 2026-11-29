@@ -130,7 +130,7 @@
 }
 
 .result-card:hover {
-    border-color: rgba(167, 139, 250, 0.35);
+    border-color: var(--border-accent);
     background: var(--surface-hover);
 }
 
@@ -191,7 +191,7 @@
     height: 9px;
     margin-top: 18px;
 
-    background: #302838;
+    background: var(--meter-track);
     border: 1px solid var(--border-interactive);
     border-radius: 20px;
     overflow: hidden;

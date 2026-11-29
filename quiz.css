@@ -230,7 +230,7 @@
 
 .quiz-next {
     background: var(--purple);
-    color: #100c19;
+    color: var(--text-on-accent);
 
     border: 1px solid var(--purple);
 }

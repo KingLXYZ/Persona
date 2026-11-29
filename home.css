@@ -1,5 +1,5 @@
 /* Estilos exclusivos da página inicial do PERSONA. */
-.home-refresh { --home-accent: #a78bfa; --home-bright: #c4b5fd; }
+.home-refresh { --home-accent: var(--purple); --home-bright: var(--purple-light); }
         .home-refresh .hero {
             height: auto;
             min-height: min(740px, 92vh);
@@ -40,7 +40,7 @@
             border-bottom: 1px solid rgba(167, 139, 250, .36);
             transition: color .2s ease, border-color .2s ease;
         }
-        .home-refresh .home-text-link:hover { color: #eee7ff; border-color: #c4b5fd; }
+        .home-refresh .home-text-link:hover { color: #eee7ff; border-color: var(--purple-light); }
         .home-refresh .home-text-link:focus-visible,
         .home-refresh .dimension-choice:focus-visible {
             outline: 2px solid #d4c6ff;
@@ -117,7 +117,7 @@
             height: 28px;
             border: 1px solid rgba(167, 139, 250, .28);
             border-radius: 50%;
-            color: #c4b5fd;
+            color: var(--purple-light);
             font-size: 1rem;
             line-height: 1;
             transition: transform .2s ease, background .2s ease;
@@ -191,7 +191,7 @@
             font-size: 0.8125rem;
             line-height: 1.7;
         }
-        .home-refresh .home-smallprint a { color: #c4b5fd; text-underline-offset: 3px; }
+        .home-refresh .home-smallprint a { color: var(--purple-light); text-underline-offset: 3px; }
         @media (max-width: 950px) {
             .home-refresh .hero { min-height: 0; }
             .home-refresh .concept.section { grid-template-columns: minmax(0, 1fr); gap: 22px; }

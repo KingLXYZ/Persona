@@ -12,6 +12,9 @@
 
     --border: rgba(255, 255, 255, 0.10);
     --border-interactive: #70657f;
+    --text-on-accent: #100c19;
+    --meter-track: #302838;
+    --border-accent: rgba(167, 139, 250, 0.35);
 }
 
 * {
@@ -44,7 +47,7 @@ a {
 
 ::selection {
     background: var(--purple);
-    color: #100c19;
+    color: var(--text-on-accent);
 }
 
 /* =========================
@@ -214,7 +217,7 @@ h2 span {
 
 .primary-button {
     background: var(--purple);
-    color: #100c19;
+    color: var(--text-on-accent);
 }
 
 .primary-button:hover {
@@ -498,7 +501,7 @@ h2 span {
 
 .secondary-button:hover {
     background: var(--purple);
-    color: #100c19;
+    color: var(--text-on-accent);
     transform: translateY(-3px);
 }
 
@@ -842,6 +845,6 @@ h2 span {
 }
 .skip-link:focus {
     transform: none;
-    outline: 3px solid #a78bfa;
+    outline: 3px solid var(--purple);
     outline-offset: 3px;
 }

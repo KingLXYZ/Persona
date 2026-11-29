@@ -10,6 +10,11 @@ O versionamento dos lançamentos do site será independente da revisão metodol�
 
 Reservado para alterações futuras, ainda não incluídas em um lançamento identificado. Quando definirmos a primeira versão formal, registraremos sua data e o conjunto de mudanças correspondente.
 
+### 2026-11-29 — Variáveis de cores (correção 15)
+
+- Centralizadas cores funcionais recorrentes e vinculados os acentos locais da Home às variáveis globais, sem alterar os valores cromáticos.
+- Preservados fallbacks, gradientes específicos e cores de geração de QR Code. Cache atualizado nas cinco páginas; testes pendentes.
+
 ### 2026-11-29 — Navegação dos resultados (melhoria 14.2)
 
 - Links numerados e grade responsiva alinhados ao estilo da metodologia; mantidos modo compacto, seção atual e ocultação de links indisponíveis.
