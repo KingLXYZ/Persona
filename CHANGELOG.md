@@ -10,6 +10,11 @@ O versionamento dos lançamentos do site será independente da revisão metodol�
 
 Reservado para alterações futuras, ainda não incluídas em um lançamento identificado. Quando definirmos a primeira versão formal, registraremos sua data e o conjunto de mudanças correspondente.
 
+### 2026-11-29 — Encerramento da correção 10 (conteúdo horizontal)
+
+- Revisados oito arquivos CSS e consideradas as verificações anteriores de responsividade, zoom e transbordamento da correção 08.
+- Validação visual no celular aprovada pelo responsável pelo projeto. Nenhuma nova falha identificada; sem alterações no código funcional.
+
 ### 2026-11-28 — Padronização da terminologia pública (correção 09)
 
 - Padronizados os termos perguntas, exploração, perfil e salvamento, com avisos metodológicos consistentes e linguagem mais clara sobre aplicações anteriores.
