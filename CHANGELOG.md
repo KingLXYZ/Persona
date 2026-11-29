@@ -10,10 +10,15 @@ O versionamento dos lançamentos do site será independente da revisão metodol�
 
 Reservado para alterações futuras, ainda não incluídas em um lançamento identificado. Quando definirmos a primeira versão formal, registraremos sua data e o conjunto de mudanças correspondente.
 
+### 2026-11-29 — Navegação dos resultados (melhoria 14.2)
+
+- Links numerados e grade responsiva alinhados ao estilo da metodologia; mantidos modo compacto, seção atual e ocultação de links indisponíveis.
+- Cache atualizado; testes de regressão pendentes.
+
 ### 2026-11-29 — Navegação da metodologia (melhoria 14.1)
 
 - Navegação interna redesenhada com seis links numerados, grade responsiva, área de toque mínima de 44 px e estados de foco e hover.
-- Mantidos os destinos originais e as variáveis de cores existentes; elementos decorativos ocultos de leitores de tela. Cache atualizado; testes pendentes.
+- Mantidos os destinos originais e as variáveis de cores existentes; elementos decorativos ocultos de leitores de tela. Cache atualizado; dez testes aprovados pelo responsável e aparência mobile conferida por captura de tela. Melhoria 14.1 encerrada.
 
 ### 2026-11-29 — Revisão de redundâncias CSS (correção 14)
 
