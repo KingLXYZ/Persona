@@ -13,7 +13,7 @@ Reservado para alterações futuras, ainda não incluídas em um lançamento ide
 ### 2026-11-29 — Variáveis de cores (correção 15)
 
 - Centralizadas cores funcionais recorrentes e vinculados os acentos locais da Home às variáveis globais, sem alterar os valores cromáticos.
-- Preservados fallbacks, gradientes específicos e cores de geração de QR Code. Cache atualizado nas cinco páginas; testes pendentes.
+- Preservados fallbacks, gradientes específicos e cores de geração de QR Code. Cache atualizado nas cinco páginas; doze testes de regressão aprovados pelo responsável, incluindo aparência, acessibilidade, QR Code, GitHub Actions e GitHub Pages. Correção 15 encerrada.
 
 ### 2026-11-29 — Navegação dos resultados (melhoria 14.2)
 
