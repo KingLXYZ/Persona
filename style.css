@@ -445,15 +445,6 @@ h2 span {
     font-weight: 700;
 }
 
-.concept-signature {
-    display: inline-block;
-    margin-top: 15px;
-
-    color: var(--purple);
-    font-size: 0.6875rem;
-    letter-spacing: 0.09375rem;
-}
-
 /* =========================
    DIMENSÕES
 ========================= */
@@ -464,59 +455,6 @@ h2 span {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 16px;
-}
-
-.dimension-card {
-    position: relative;
-    min-height: 235px;
-
-    padding: 30px;
-
-    background: var(--surface);
-    border: 1px solid var(--border);
-
-    transition:
-        background 0.3s ease,
-        border-color 0.3s ease,
-        transform 0.3s ease;
-}
-
-.dimension-card:hover {
-    background: var(--surface-hover);
-    border-color: rgba(167, 139, 250, 0.5);
-    transform: translateY(-4px);
-}
-
-.card-number {
-    color: var(--purple);
-    font-size: 0.6875rem;
-    letter-spacing: 0.125rem;
-    font-weight: 700;
-}
-
-.dimension-card h3 {
-    margin-top: 32px;
-
-    font-family: "Manrope", sans-serif;
-    font-size: 1.25rem;
-    font-weight: 700;
-}
-
-.dimension-card p {
-    margin-top: 13px;
-
-    color: var(--muted);
-    font-size: 0.875rem;
-    line-height: 1.75;
-}
-
-.card-arrow {
-    position: absolute;
-    right: 27px;
-    top: 27px;
-
-    color: var(--purple);
-    font-size: 0.9375rem;
 }
 
 /* =========================
@@ -761,29 +699,10 @@ h2 span {
         line-height: 1.85;
     }
 
-    .concept-signature {
-        font-size: 0.625rem;
-        letter-spacing: 0.0625rem;
-    }
-
     .dimension-grid {
         grid-template-columns: 1fr;
         gap: 14px;
         margin-top: 40px;
-    }
-
-    .dimension-card {
-        min-height: 190px;
-        padding: 26px;
-    }
-
-    .dimension-card h3 {
-        margin-top: 25px;
-        font-size: 1.1875rem;
-    }
-
-    .dimension-card p {
-        font-size: 0.875rem;
     }
 
     .closing {
@@ -820,9 +739,6 @@ h2 span {
         width: min(100%, 270px);
     }
 
-    .dimension-card {
-        padding: 23px;
-    }
 }
 
 /* =========================

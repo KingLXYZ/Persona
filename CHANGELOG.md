@@ -10,6 +10,12 @@ O versionamento dos lançamentos do site será independente da revisão metodol�
 
 Reservado para alterações futuras, ainda não incluídas em um lançamento identificado. Quando definirmos a primeira versão formal, registraremos sua data e o conjunto de mudanças correspondente.
 
+### 2026-11-29 — Revisão de redundâncias CSS (correção 14)
+
+- Removidos 12 blocos associados a quatro classes sem referências textuais no HTML e JavaScript atuais.
+- Consolidadas regras da navegação rápida dos resultados e removida declaração mobile redundante de `flex-wrap`; alternativas `vh`/`svh` preservadas.
+- Cache dos estilos alterados incrementado. Testes de regressão pendentes.
+
 ### 2026-11-29 — Imagem de compartilhamento (correção 13)
 
 - PNG original de 1200 × 630 pixels preservado: teste de recompressão sem perdas com Pillow não reduziu os 683.350 bytes.

@@ -654,7 +654,10 @@
 ========================================== */
 
 .result-quick-nav {
-    position: relative;
+    position: sticky;
+    top: 8px;
+    z-index: 20;
+    transition: padding 0.2s ease, box-shadow 0.2s ease;
     margin: 0 0 28px;
     padding: 20px 22px;
     border: 1px solid var(--border);
@@ -712,6 +715,7 @@
 
 @media (max-width: 600px) {
     .result-quick-nav {
+        position: static;
         padding: 18px 0 16px;
         margin-bottom: 16px;
     }
@@ -721,7 +725,6 @@
     }
 
     .result-quick-nav-links {
-        flex-wrap: wrap;
         gap: 8px;
         padding: 2px 16px 10px;
     }
@@ -746,12 +749,6 @@
 
 
 /* Navegação contextual: discreta e acessível em telas pequenas. */
-.result-quick-nav {
-    position: sticky;
-    top: 8px;
-    z-index: 20;
-    transition: padding 0.2s ease, box-shadow 0.2s ease;
-}
 .result-quick-nav--compact {
     padding-top: 12px;
     padding-bottom: 12px;
@@ -785,7 +782,6 @@
     outline-offset: 3px;
 }
 @media (max-width: 600px) {
-    .result-quick-nav { position: static; }
     .result-quick-nav--compact { padding: 10px 0 6px; }
     .result-back-to-top { width: 44px; height: 44px; }
 }
