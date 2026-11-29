@@ -13,7 +13,7 @@ Reservado para alterações futuras, ainda não incluídas em um lançamento ide
 ### 2026-11-29 — Imagem de compartilhamento (correção 13)
 
 - PNG original de 1200 × 630 pixels preservado: teste de recompressão sem perdas com Pillow não reduziu os 683.350 bytes.
-- Adicionado `twitter:image:alt`, consistente com o texto alternativo Open Graph. URL e imagem mantidas; validação final pendente.
+- Adicionado `twitter:image:alt`, consistente com o texto alternativo Open Graph. URL e imagem mantidas; cinco verificações finais aprovadas pelo responsável (página inicial, prévia no WhatsApp, título e descrição, GitHub Actions e GitHub Pages). Correção 13 encerrada.
 
 ### 2026-11-29 — Otimização das fontes locais (correção 12)
 
