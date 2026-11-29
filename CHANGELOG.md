@@ -14,7 +14,7 @@ Reservado para alterações futuras, ainda não incluídas em um lançamento ide
 
 - Workflow de testes com `contents: read`, credenciais Git não persistidas, limite de cinco minutos e Actions oficiais fixadas por SHA completo.
 - Configurações administrativas ajustadas pelo responsável: Actions oficiais e do proprietário, exigência de SHA completo e aprovação de colaboradores externos; mantidas permissões padrão de leitura e criação/aprovação automática de pull requests desativada.
-- Cinco verificações funcionais aprovadas; execuções #79 a #82 bem-sucedidas. Validação de nova publicação do GitHub Pages após as restrições administrativas pendente.
+- Cinco verificações funcionais aprovadas; execuções #79 a #82 bem-sucedidas. Validação final aprovada após as restrições administrativas: testes #84 (7 s) e publicação GitHub Pages #284 (40 s). Correção 11 encerrada.
 
 ### 2026-11-29 — Encerramento da correção 10 (conteúdo horizontal)
 
