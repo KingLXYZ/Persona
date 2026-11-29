@@ -13,8 +13,8 @@ Reservado para alterações futuras, ainda não incluídas em um lançamento ide
 ### 2026-11-29 — Otimização das fontes locais (correção 12)
 
 - Fontes variáveis DM Sans e Manrope convertidas para WOFF2, preservando famílias, intervalos declarados, licenças e `font-display: swap`.
-- Tamanho total dos arquivos reduzido de 404.864 para 142.608 bytes (64,8%). TTF originais mantidos temporariamente.
-- Referências locais atualizadas e cache de `fonts.css` incrementado nas cinco páginas. Validação no navegador e avaliação de precarregamento pendentes.
+- Tamanho total dos arquivos reduzido de 404.864 para 142.608 bytes (64,8%). TTF originais removidos da árvore atual após validação; licenças preservadas.
+- Referências locais atualizadas e cache de `fonts.css` incrementado nas cinco páginas. Dez verificações finais aprovadas pelo responsável, incluindo tipografia, dispositivos móveis, carregamento WOFF2, testes automatizados e publicação. Precarregamento não implementado por falta de medição que justifique sua necessidade. Correção 12 encerrada.
 
 ### 2026-11-29 — Segurança do GitHub Actions (correção 11)
 
