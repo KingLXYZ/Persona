@@ -10,6 +10,11 @@ O versionamento dos lançamentos do site será independente da revisão metodol�
 
 Reservado para alterações futuras, ainda não incluídas em um lançamento identificado. Quando definirmos a primeira versão formal, registraremos sua data e o conjunto de mudanças correspondente.
 
+### 2026-11-29 — Imagem de compartilhamento (correção 13)
+
+- PNG original de 1200 × 630 pixels preservado: teste de recompressão sem perdas com Pillow não reduziu os 683.350 bytes.
+- Adicionado `twitter:image:alt`, consistente com o texto alternativo Open Graph. URL e imagem mantidas; validação final pendente.
+
 ### 2026-11-29 — Otimização das fontes locais (correção 12)
 
 - Fontes variáveis DM Sans e Manrope convertidas para WOFF2, preservando famílias, intervalos declarados, licenças e `font-display: swap`.
