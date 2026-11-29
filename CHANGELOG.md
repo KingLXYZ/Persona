@@ -10,6 +10,12 @@ O versionamento dos lançamentos do site será independente da revisão metodol�
 
 Reservado para alterações futuras, ainda não incluídas em um lançamento identificado. Quando definirmos a primeira versão formal, registraremos sua data e o conjunto de mudanças correspondente.
 
+### 2026-11-29 — Otimização das fontes locais (correção 12)
+
+- Fontes variáveis DM Sans e Manrope convertidas para WOFF2, preservando famílias, intervalos declarados, licenças e `font-display: swap`.
+- Tamanho total dos arquivos reduzido de 404.864 para 142.608 bytes (64,8%). TTF originais mantidos temporariamente.
+- Referências locais atualizadas e cache de `fonts.css` incrementado nas cinco páginas. Validação no navegador e avaliação de precarregamento pendentes.
+
 ### 2026-11-29 — Segurança do GitHub Actions (correção 11)
 
 - Workflow de testes com `contents: read`, credenciais Git não persistidas, limite de cinco minutos e Actions oficiais fixadas por SHA completo.
