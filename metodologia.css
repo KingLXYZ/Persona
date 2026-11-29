@@ -22,14 +22,43 @@
         }
         .method-notice strong { color: var(--text); }
         .method-nav {
-            display: flex; flex-wrap: wrap; gap: 12px 25px;
-            padding: 20px 0 25px; border-top: 1px solid var(--border);
+            display: grid; grid-template-columns: repeat(6, minmax(0, 1fr));
+            gap: 8px; padding: 20px 0 25px;
+            border-top: 1px solid var(--border);
+        }
+        .method-nav-title {
+            grid-column: 1 / -1; margin-bottom: 6px;
+            color: var(--purple); font-size: 0.6875rem;
+            font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
         }
         .method-nav a {
-            display: inline-flex; align-items: center; min-height: 24px; min-width: 24px;
-            font-size: 0.75rem; color: var(--muted); transition: color .2s ease;
+            display: flex; align-items: center; gap: 6px;
+            min-height: 44px; min-width: 0; padding: 10px 8px;
+            border: 1px solid var(--border-interactive); border-radius: 8px;
+            background: var(--surface); color: var(--text);
+            font-size: 0.75rem; transition: color .2s ease, background .2s ease, border-color .2s ease;
         }
-        .method-nav a:hover, .method-reference a:hover { color: var(--purple-light); }
+        .method-nav-number, .method-nav-arrow {
+            color: var(--purple); flex-shrink: 0; font-size: 0.6875rem;
+        }
+        .method-nav-label { min-width: 0; overflow-wrap: anywhere; }
+        .method-nav-arrow { margin-left: auto; }
+        .method-nav a:hover, .method-nav a:focus-visible {
+            color: var(--purple-light); background: var(--surface-hover);
+            border-color: var(--purple);
+        }
+        .method-nav a:focus-visible { outline-offset: 2px; }
+        .method-reference a:hover { color: var(--purple-light); }
+        @media (max-width: 1100px) {
+            .method-nav { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+        }
+        @media (max-width: 700px) {
+            .method-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media (max-width: 340px) {
+            .method-nav a { flex-wrap: wrap; }
+            .method-nav-arrow { display: none; }
+        }
         .method-section {
             padding: 75px 0; border-top: 1px solid var(--border);
             scroll-margin-top: 24px;
