@@ -6,6 +6,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const mensagem = document.getElementById("journey-message");
   const anoAtualEl = document.getElementById("current-year");
   if (anoAtualEl) anoAtualEl.textContent = String(new Date().getFullYear());
+  const REVISAO_INSTRUMENTO = window.PersonaRevisoes?.instrumentoAtual;
+  const revisaoDisponivel = Number.isInteger(REVISAO_INSTRUMENTO) && REVISAO_INSTRUMENTO >= 1;
   const dimensoes = [
     { chave: "social", nome: "Social" },
     { chave: "cognitiva", nome: "Cognitiva" },
@@ -48,8 +50,8 @@ document.addEventListener("DOMContentLoaded", () => {
     medidor.setAttribute("aria-valuemin", "0");
     medidor.setAttribute("aria-valuemax", "100");
     medidor.setAttribute("aria-valuenow", String(pontuacao));
-    const atual = registro.versao === 3 && registro.revisaoInstrumento === 2;
-    medidor.setAttribute("aria-valuetext", atual ? `${pontuacao} de 100, em uma escala de ${extremos[0]} a ${extremos[1]}.` : `${pontuacao} de 100. Registro de uma aplicação anterior.`);
+    const atual = revisaoDisponivel && registro.versao === 3 && registro.revisaoInstrumento === REVISAO_INSTRUMENTO;
+    medidor.setAttribute("aria-valuetext", atual ? `${pontuacao} de 100, em uma escala de ${extremos[0]} a ${extremos[1]}.` : `${pontuacao} de 100. ${!revisaoDisponivel && registro.versao === 3 ? "Revisão temporariamente indisponível." : "Registro de uma aplicação anterior."}`);
     const preenchimento = elemento("div", "journey-fill");
     preenchimento.style.width = `${pontuacao}%`;
     medidor.appendChild(preenchimento);
@@ -76,7 +78,10 @@ document.addEventListener("DOMContentLoaded", () => {
     const grade = elemento("div", "journey-score-grid");
     dimensoes.forEach(dim => grade.appendChild(montarDimensao(dim, registro)));
     detalhes.appendChild(grade);
-    if (registro.versao === 3 && registro.revisaoInstrumento !== 2) {
+    if (registro.versao === 3 && !revisaoDisponivel) {
+      detalhes.appendChild(elemento("p", "journey-action-note",
+        "Não foi possível verificar a revisão desta exploração. As pontuações foram preservadas. Atualize a página antes de comparar resultados."));
+    } else if (registro.versao === 3 && registro.revisaoInstrumento !== REVISAO_INSTRUMENTO) {
       detalhes.appendChild(elemento("p", "journey-action-note",
         "Registro de uma aplicação anterior ou cuja estrutura original não pôde ser identificada. Suas pontuações foram preservadas, mas não devem ser comparadas diretamente com as do questionário atual."));
     } else if (registro.versao < 3) {
