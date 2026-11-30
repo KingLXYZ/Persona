@@ -220,3 +220,11 @@
     .home-refresh .dimension-choice:hover { transform: none; }
     .home-refresh .dimension-detail.is-changing { animation: none; }
 }
+
+/* Ações apresentadas quando existe um perfil salvo. */
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}

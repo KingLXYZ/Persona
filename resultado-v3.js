@@ -586,42 +586,24 @@
     const secao = document.createElement("section");
     secao.className = "result-share";
     secao.setAttribute("aria-label", "Compartilhar meu perfil");
-    secao.style.marginTop = "32px";
-    secao.style.padding = "26px";
-    secao.style.border = "1px solid var(--border)";
-    secao.style.background = "var(--surface)";
 
     // Painel nativo: fechado inicialmente e acessível por teclado/toque.
     const painel = document.createElement("details");
     painel.className = "result-share-details";
     const titulo = document.createElement("summary");
     titulo.textContent = "Compartilhar meu perfil";
-    titulo.style.fontSize = "24px";
-    titulo.style.fontWeight = "700";
-    titulo.style.cursor = "pointer";
-    titulo.style.padding = "4px 0";
 
     const explicacao = document.createElement("p");
+    explicacao.className = "result-share-description";
     explicacao.textContent = "Escolha o que deseja mostrar. A imagem é criada no seu navegador, sem publicar suas respostas automaticamente.";
-    explicacao.style.color = "var(--muted)";
-    explicacao.style.lineHeight = "1.7";
 
     const rotulo = document.createElement("label");
+    rotulo.className = "result-share-label";
     rotulo.textContent = "Formato da imagem";
     rotulo.htmlFor = "persona-share-format";
-    rotulo.style.display = "block";
-    rotulo.style.marginTop = "20px";
 
     const formato = document.createElement("select");
     formato.id = "persona-share-format";
-    formato.style.display = "block";
-    formato.style.width = "100%";
-    formato.style.maxWidth = "340px";
-    formato.style.padding = "12px";
-    formato.style.marginTop = "8px";
-    formato.style.background = "#171022";
-    formato.style.color = "#f7f4ff";
-    formato.style.border = "1px solid #65478b";
     [["completo", "Completo — cinco dimensões"],
       ["resumido", "Resumido — dois destaques"]].forEach(([valor, nome]) => {
       const opcao = document.createElement("option");
@@ -631,14 +613,10 @@
     });
 
     const visualizacao = document.createElement("div");
-    visualizacao.style.maxWidth = "280px";
-    visualizacao.style.marginTop = "22px";
+    visualizacao.className = "result-share-preview";
 
     const acoes = document.createElement("div");
-    acoes.style.display = "flex";
-    acoes.style.flexWrap = "wrap";
-    acoes.style.gap = "12px";
-    acoes.style.marginTop = "20px";
+    acoes.className = "result-share-actions";
 
     const baixar = document.createElement("button");
     baixar.type = "button";
@@ -651,19 +629,15 @@
     compartilhar.textContent = "Compartilhar";
 
     const aviso = document.createElement("p");
+    aviso.className = "result-share-status";
     aviso.setAttribute("role", "status");
     aviso.setAttribute("aria-live", "polite");
-    aviso.style.color = "var(--muted)";
-    aviso.style.marginTop = "14px";
     aviso.textContent = "O perfil resumido destaca pontuações, não habilidades superiores.";
 
     let canvas;
     function atualizar() {
       try {
         canvas = gerador.gerar({ pontuacoes: resultado.pontuacoes, formato: formato.value });
-        canvas.style.display = "block";
-        canvas.style.width = "100%";
-        canvas.style.height = "auto";
         canvas.setAttribute("role", "img");
         const valores = ORDEM.map((chave, ordem) => ({
           nome: DIMENSOES[resultado.versao][chave].nome,
@@ -721,8 +695,8 @@
     compartilhar.addEventListener("click", () => executar("compartilhar"));
     acoes.append(baixar, compartilhar);
     const conteudo = document.createElement("div");
+    conteudo.className = "result-share-content";
     conteudo.append(explicacao, rotulo, formato, visualizacao, acoes, aviso);
-    conteudo.style.paddingTop = "16px";
     painel.append(titulo, conteudo);
     secao.appendChild(painel);
     const jornada = document.querySelector(".result-journey-link");

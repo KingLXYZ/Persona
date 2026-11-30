@@ -10,6 +10,11 @@ O versionamento dos lançamentos do site será independente da revisão metodol�
 
 Reservado para alterações futuras, ainda não incluídas em um lançamento identificado. Quando definirmos a primeira versão formal, registraremos sua data e o conjunto de mudanças correspondente.
 
+### 2026-11-30 — Separação de estilos estáticos (correção 17)
+
+- Transferidas 36 atribuições fixas de estilo de `script.js` e `resultado-v3.js` para as folhas `home.css` e `resultado.css`, mantendo valores, estados, regras responsivas e estrutura de interação.
+- Preservadas as três larguras dinâmicas dos indicadores e da barra de progresso, assim como a geração local de cartões e a biblioteca de QR Code. Cache atualizado na Home e nos resultados; testes pendentes de confirmação.
+
 ### 2026-11-30 — Padronização da formatação (correção 16)
 
 - Ajustada a indentação de dois arquivos HTML, cinco folhas de estilo e dois módulos JavaScript próprios, preservando o conteúdo de cada linha e a ordem das regras. Removidos espaços finais no questionário; biblioteca externa de QR Code preservada.
