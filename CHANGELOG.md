@@ -10,6 +10,11 @@ O versionamento dos lançamentos do site será independente da revisão metodol�
 
 Reservado para alterações futuras, ainda não incluídas em um lançamento identificado. Quando definirmos a primeira versão formal, registraremos sua data e o conjunto de mudanças correspondente.
 
+### 2026-11-30 — Atualização da documentação técnica (correção 19)
+
+- Atualizados README, arquitetura e referência do questionário, com inventário de arquivos, dependências, revisão global, contratos de armazenamento, QR Code, execução local e cobertura de 50 testes automatizados.
+- Complementada a documentação de acessibilidade sem alterar as evidências da correção 08; identificado o plano de integração como registro histórico. Preservada a auditoria metodológica original. Alterações exclusivamente documentais; validação pendente.
+
 ### 2026-11-30 — Identificadores de revisão (correção 18)
 
 - Centralizada a revisão global do instrumento (2) em `persona-revisoes.js`, compartilhada pelo questionário, resultados e Minha Jornada. Preservadas as 30 revisões individuais, formatos históricos, chaves de armazenamento e transferência por QR Code.
