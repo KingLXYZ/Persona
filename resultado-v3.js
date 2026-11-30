@@ -7,6 +7,7 @@
 (() => {
   "use strict";
 
+  const REVISAO_INSTRUMENTO = window.PersonaRevisoes?.instrumentoAtual;
   const CHAVES_SESSAO = {
     1: "persona_resultado_v1",
     2: "persona_resultado_v2",
@@ -373,7 +374,7 @@
   function mostrarResultados(resultado, demonstracao = false) {
     const { versao, pontuacoes: scores } = resultado;
     // Registros anteriores ou sem revisão conhecida não recebem a leitura do instrumento atual.
-    const revisaoAnterior = versao === 3 && resultado.revisaoInstrumento !== 2 && !demonstracao;
+    const revisaoAnterior = versao === 3 && resultado.revisaoInstrumento !== REVISAO_INSTRUMENTO && !demonstracao;
     for (const chave of ORDEM) {
       const config = DIMENSOES[versao][chave];
       const card = document.querySelector(`[data-dimension="${chave}"]`);
@@ -715,6 +716,13 @@
     if (escolher === "1") return carregarSessao(1) || (salvoAntigo && salvoAntigo.versao === 1 ? salvoAntigo : null);
     // Sem formato explícito, prioriza o questionário atual.
     return carregarSessao(3) || salvoV3 || carregarSessao(2) || salvoAntigo || carregarSessao(1);
+  }
+
+  if (!Number.isInteger(REVISAO_INSTRUMENTO) || REVISAO_INSTRUMENTO < 1) {
+    statusEl.textContent = "Não foi possível carregar as informações necessárias para interpretar o perfil. Atualize a página. Nenhum dado foi alterado.";
+    const leitura = document.getElementById("overview-combination");
+    if (leitura) leitura.textContent = "A interpretação está temporariamente indisponível.";
+    return;
   }
 
   const parametros = new URLSearchParams(window.location.search);

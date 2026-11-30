@@ -4,7 +4,8 @@ const fs = require("node:fs");
 const path = require("node:path");
 const vm = require("node:vm");
 const fonte = fs.readFileSync(path.join(__dirname, "../resultado-v3.js"), "utf8");
-function ambiente(local, sessao) {
+const revisoes = fs.readFileSync(path.join(__dirname, "../persona-revisoes.js"), "utf8");
+function ambiente(local, sessao, { semRevisoes = false } = {}) {
   const status = { textContent: "" };
   const window = { location: { search: "?versao=3" } };
   for (const [tipo, valor] of [["localStorage", local], ["sessionStorage", sessao]]) {
@@ -16,7 +17,8 @@ function ambiente(local, sessao) {
   const contexto = vm.createContext({ window, URLSearchParams, console,
     document: { getElementById(id) { return id === "result-status" ? status : null; } }
   });
-  const marcador = '  const parametros = new URLSearchParams';
+  if (!semRevisoes) vm.runInContext(revisoes, contexto);
+  const marcador = '  if (!Number.isInteger(REVISAO_INSTRUMENTO)';
   const pos = fonte.indexOf(marcador);
   assert.ok(pos >= 0);
   vm.runInContext(fonte.slice(0, pos) +
@@ -67,4 +69,13 @@ test("selecao prioriza formato atual e respeita consultas explicitas", () => {
   sessoes.clear();
   assert.equal(selecionar("1", antigo, atual), null);
   assert.equal(selecionar(null, null, null), null);
+});
+
+test("revisao indisponivel impede interpretacao e acesso ao armazenamento", () => {
+  let leituras = 0;
+  const dados = { getItem() { leituras++; return null; } };
+  const e = ambiente(dados, dados, { semRevisoes: true });
+  assert.doesNotThrow(() => vm.runInContext(fonte, e.contexto));
+  assert.match(e.status.textContent, /Não foi possível carregar as informações/);
+  assert.equal(leituras, 0);
 });

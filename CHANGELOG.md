@@ -10,6 +10,11 @@ O versionamento dos lançamentos do site será independente da revisão metodol�
 
 Reservado para alterações futuras, ainda não incluídas em um lançamento identificado. Quando definirmos a primeira versão formal, registraremos sua data e o conjunto de mudanças correspondente.
 
+### 2026-11-30 — Identificadores de revisão (correção 18)
+
+- Centralizada a revisão global do instrumento (2) em `persona-revisoes.js`, compartilhada pelo questionário, resultados e Minha Jornada. Preservadas as 30 revisões individuais, formatos históricos, chaves de armazenamento e transferência por QR Code.
+- Tratada a indisponibilidade do módulo: questionário e interpretação dos resultados interrompidos com aviso; histórico mantém pontuações e controles de privacidade, sem classificar registros como atuais. Cache atualizado e testes de regressão ampliados; aprovação pendente.
+
 ### 2026-11-30 — Separação de estilos estáticos (correção 17)
 
 - Transferidas 36 atribuições fixas de estilo de `script.js` e `resultado-v3.js` para as folhas `home.css` e `resultado.css`, mantendo valores, estados, regras responsivas e estrutura de interação.

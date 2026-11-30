@@ -10,7 +10,7 @@
 
   const VERSAO = 3;
   // Revisão metodológica interna, independente da versão de armazenamento.
-  const REVISAO_INSTRUMENTO = 2;
+  const REVISAO_INSTRUMENTO = window.PersonaRevisoes?.instrumentoAtual;
   const CHAVE_RESULTADO = "persona_resultado_v3";
   const CHAVE_PROGRESSO = "persona_progresso_v3";
 
@@ -43,7 +43,8 @@
   }
 
   // Mostra uma mensagem visível se um dos módulos não tiver carregado.
-  if (!window.PersonaQuizDados ||
+  if (!Number.isInteger(REVISAO_INSTRUMENTO) || REVISAO_INSTRUMENTO < 1 ||
+      !window.PersonaQuizDados ||
       !window.PersonaQuizPontuacao ||
       typeof window.PersonaQuizPontuacao.calcularPontuacoes !== "function" ||
       !window.PersonaQuizProgresso ||

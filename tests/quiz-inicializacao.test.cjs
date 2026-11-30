@@ -6,6 +6,7 @@ const path = require('node:path');
 const vm = require('node:vm');
 
 const controlador = fs.readFileSync(path.join(__dirname, '..', 'quiz-v3.js'), 'utf8');
+const revisoes = fs.readFileSync(path.join(__dirname, '..', 'persona-revisoes.js'), 'utf8');
 const dados = fs.readFileSync(path.join(__dirname, '..', 'quiz-perguntas.js'), 'utf8');
 
 function executar({ ausente = null, bloquearArmazenamento = false } = {}) {
@@ -37,6 +38,7 @@ function executar({ ausente = null, bloquearArmazenamento = false } = {}) {
     }
   });
   const contexto = vm.createContext({ window, document, console: { warn() {}, error() {} } });
+  vm.runInContext(revisoes, contexto);
   vm.runInContext(dados, contexto);
   if (ausente) delete window[ausente];
   assert.doesNotThrow(() => vm.runInContext(controlador, contexto));
@@ -44,7 +46,7 @@ function executar({ ausente = null, bloquearArmazenamento = false } = {}) {
 }
 
 for (const modulo of [
-  'PersonaQuizDados', 'PersonaQuizPontuacao', 'PersonaQuizProgresso', 'PersonaQuizInterface'
+  'PersonaRevisoes', 'PersonaQuizDados', 'PersonaQuizPontuacao', 'PersonaQuizProgresso', 'PersonaQuizInterface'
 ]) {
   test(`módulo ausente ${modulo} exibe erro em vez de manter carregando`, () => {
     const elementos = executar({ ausente: modulo });
