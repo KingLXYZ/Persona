@@ -57,6 +57,7 @@ A ausência ou invalidez da revisão global impede a inicialização do question
 - Preservar a escala de 1 a 5, os itens invertidos e a fórmula de pontuação, salvo revisão metodológica deliberada.
 - `sessionStorage['persona_progresso_v3']` armazena respostas individuais, ordem, posição e metadados de revisão durante a tentativa.
 - `sessionStorage['persona_resultado_v3']` armazena pontuações e metadados de conclusão para a página de resultados.
+- A Home e os links explícitos entre perfis salvos usam `resultado.html?versao=<n>&origem=salvo`. Essa consulta seleciona somente o perfil salvo da versão solicitada, sem recorrer ao resultado temporário se o perfil não estiver disponível. A conclusão do questionário, a visualização de QR importado e o acesso genérico preservam a prioridade anterior.
 - O sorteio **evita** dimensões iguais consecutivas quando há alternativas disponíveis; não garante alternância perfeita em todas as ordens possíveis.
 - O armazenamento é por sessão do navegador; não equivale à sincronização entre dispositivos.
 
@@ -68,7 +69,7 @@ Na pasta raiz do repositório, com Node.js instalado:
 node --test tests/*.test.cjs
 ```
 
-A suíte completa contém **50 testes em 11 arquivos** na revisão de 30/11/2026. A execução [nº 105](https://github.com/KingLXYZ/Persona/actions/runs/46531783193) confirmou 50 aprovados, 0 falhas, no Pull Request #5. Além dos testes do questionário, há cobertura de cache, inicialização, resultados, histórico, exclusão, QR, compartilhamento e dependência da revisão global. Os testes não substituem testes manuais de interface, navegação por teclado, conclusão e exibição de resultados.
+A suíte completa contém **54 testes em 11 arquivos** na revisão de 30/11/2026. A execução [nº 112](https://github.com/KingLXYZ/Persona/actions/runs/46534948443) confirmou 54 aprovados, 0 falhas, no Pull Request #7. Os quatro casos adicionais em `tests/resultado-armazenamento.test.cjs` cobrem a prioridade do perfil salvo nas três versões, a ausência de substituição por resultados temporários, o aviso de indisponibilidade e o destino do botão da Home. Além dos testes do questionário, há cobertura de cache, inicialização, resultados, histórico, exclusão, QR, compartilhamento e dependência da revisão global. Os testes não substituem testes manuais de interface, navegação por teclado, conclusão e exibição de resultados.
 
 ## Checklist antes de publicar mudanças
 

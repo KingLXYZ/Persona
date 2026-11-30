@@ -30,7 +30,7 @@ Site estático em HTML, CSS e JavaScript clássico, sem servidor de aplicação 
 | `tests/`, `.github/workflows/testes.yml` | Testes Node.js e integração contínua. |
 | `docs/`, `CHANGELOG.md` | Documentação e histórico de mudanças. |
 
-Inventário em 30/11/2026, após a correção 18: cinco páginas HTML, oito folhas CSS, 14 módulos JavaScript próprios e uma biblioteca JavaScript de terceiros; 11 arquivos de testes.
+Inventário em 30/11/2026, durante a auditoria final: cinco páginas HTML, oito folhas CSS, 14 módulos JavaScript próprios e uma biblioteca JavaScript de terceiros; 11 arquivos de testes.
 
 ## Executar localmente
 
@@ -70,7 +70,7 @@ Com Node.js instalado, execute na raiz do repositório:
 node --test tests/*.test.cjs
 ```
 
-A suíte abrange perguntas, pontuação, progresso, navegação, inicialização, armazenamento de resultados, recuperação do histórico, exclusão seletiva, QR Code, compartilhamento, cache e revisões. Em 30/11/2026, a execução [nº 105](https://github.com/KingLXYZ/Persona/actions/runs/46531783193) aprovou 50 testes (0 falhas) no Pull Request #5; a correção 18 também recebeu 12 verificações de regressão confirmadas pelo mantenedor. O GitHub Actions utiliza Node.js 22, verifica a sintaxe dos arquivos JavaScript e executa a suíte em pushes para main, pull requests e acionamentos manuais. Os testes de navegação extraem funções do controlador e podem precisar de atualização se essas funções forem movidas. Ainda não existe teste automatizado de ponta a ponta para a interface no navegador.
+A suíte abrange perguntas, pontuação, progresso, navegação, inicialização, armazenamento de resultados, recuperação do histórico, exclusão seletiva, QR Code, compartilhamento, cache e revisões. Em 30/11/2026, a execução [nº 112](https://github.com/KingLXYZ/Persona/actions/runs/46534948443) aprovou 54 testes (0 falhas) no Pull Request #7, incluindo quatro novos casos sobre a distinção entre perfil salvo e resultado temporário. O mantenedor confirmou dez verificações manuais dessa correção após a integração à `main`. O GitHub Actions utiliza Node.js 22, verifica a sintaxe dos arquivos JavaScript e executa a suíte em pushes para main, pull requests e acionamentos manuais. Os testes de navegação extraem funções do controlador e podem precisar de atualização se essas funções forem movidas. Ainda não existe teste automatizado de ponta a ponta para a interface no navegador.
 
 ## Testes manuais recomendados antes da publicação
 
@@ -84,7 +84,7 @@ Scripts antigos não referenciados foram retirados em etapas anteriores; o hist�
 
 ## Acessibilidade
 
-O registro da auditoria interna, das evidências e das limitações está em [`docs/acessibilidade.md`](docs/acessibilidade.md). O encerramento da correção 08 não constitui declaração formal de conformidade WCAG.
+O registro da auditoria interna, das evidências e das limitações está em [`docs/acessibilidade.md`](docs/acessibilidade.md). A correção 08 e a etapa 6 da auditoria final somaram 190 verificações manuais aprovadas pelo mantenedor, incluindo regressões. Nas execuções Lighthouse apresentadas pelo mantenedor, as cinco páginas obtiveram 100/100 em acessibilidade, boas práticas e SEO; o desempenho variou de 94 a 100 (média descritiva de 96,4). Oito verificações de responsividade também foram confirmadas. Esses resultados não constituem declaração formal de conformidade WCAG, medição de campo ou garantia de desempenho em todos os dispositivos. As condições e limitações estão registradas no CHANGELOG.
 
 ## Documentos complementares
 

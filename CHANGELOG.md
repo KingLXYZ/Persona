@@ -10,6 +10,12 @@ O versionamento dos lançamentos do site será independente da revisão metodol�
 
 Reservado para alterações futuras, ainda não incluídas em um lançamento identificado. Quando definirmos a primeira versão formal, registraremos sua data e o conjunto de mudanças correspondente.
 
+### 2026-11-30 — Auditoria final: documentação e metodologia (etapa 7)
+
+- Conferidas a estrutura de 30 itens, a distribuição de três itens diretos e três invertidos por dimensão, a fórmula de pontuação, as faixas interpretativas e as limitações científicas descritas na metodologia pública. O instrumento permanece experimental, sem validação psicométrica.
+- Atualizados README e arquitetura com os 54 testes aprovados no Pull Request #7, o contrato de navegação dos perfis salvos e os registros pertinentes da auditoria final. Complementada a seção de privacidade da metodologia com informações sobre o formulário externo de feedback.
+- Nenhuma alteração nas perguntas, cálculos, interpretações, scripts, estilos ou versões de cache. Validação da publicação pendente.
+
 ### 2026-11-30 — Auditoria final: acessibilidade (etapa 6)
 
 - Inspeção dos recursos de acessibilidade das cinco páginas e cálculo amostral de seis combinações de contraste, todas acima dos mínimos de referência aplicáveis.
