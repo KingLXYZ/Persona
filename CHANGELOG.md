@@ -13,7 +13,8 @@ Reservado para alterações futuras, ainda não incluídas em um lançamento ide
 ### 2026-11-30 — Identificadores de revisão (correção 18)
 
 - Centralizada a revisão global do instrumento (2) em `persona-revisoes.js`, compartilhada pelo questionário, resultados e Minha Jornada. Preservadas as 30 revisões individuais, formatos históricos, chaves de armazenamento e transferência por QR Code.
-- Tratada a indisponibilidade do módulo: questionário e interpretação dos resultados interrompidos com aviso; histórico mantém pontuações e controles de privacidade, sem classificar registros como atuais. Cache atualizado e testes de regressão ampliados; aprovação pendente.
+- Tratada a indisponibilidade do módulo: questionário e interpretação dos resultados interrompidos com aviso; histórico mantém pontuações e controles de privacidade, sem classificar registros como atuais. Cache atualizado e testes de regressão ampliados.
+- Aprovados 50 testes automatizados no Pull Request #5 e doze testes de regressão confirmados pelo responsável após a integração à `main`, incluindo compatibilidade histórica, recuperação do progresso, transferência por QR Code, GitHub Actions e GitHub Pages. Correção 18 encerrada.
 
 ### 2026-11-30 — Separação de estilos estáticos (correção 17)
 
