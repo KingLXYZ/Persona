@@ -13,7 +13,8 @@ Reservado para alterações futuras, ainda não incluídas em um lançamento ide
 ### 2026-11-30 — Padronização da formatação (correção 16)
 
 - Ajustada a indentação de dois arquivos HTML, cinco folhas de estilo e dois módulos JavaScript próprios, preservando o conteúdo de cada linha e a ordem das regras. Removidos espaços finais no questionário; biblioteca externa de QR Code preservada.
-- Atualizados os parâmetros de cache dos sete arquivos CSS/JS alterados nas cinco páginas. Validação automatizada e testes manuais pendentes de confirmação.
+- Atualizados os parâmetros de cache dos sete arquivos CSS/JS alterados nas cinco páginas. Ajustado o teste de exclusão de dados para localizar as declarações independentemente da indentação, mantendo todas as verificações originais.
+- Aprovados 44 testes automatizados no Pull Request #3 e doze testes de regressão confirmados pelo responsável após a integração à `main`, incluindo GitHub Actions e GitHub Pages. Correção 16 encerrada.
 
 ### 2026-11-29 — Variáveis de cores (correção 15)
 
