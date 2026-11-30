@@ -10,6 +10,11 @@ O versionamento dos lançamentos do site será independente da revisão metodol�
 
 Reservado para alterações futuras, ainda não incluídas em um lançamento identificado. Quando definirmos a primeira versão formal, registraremos sua data e o conjunto de mudanças correspondente.
 
+### 2026-11-30 — Auditoria final: acesso explícito ao perfil salvo
+
+- Diferenciado o acesso ao perfil salvo (Home e links entre perfis salvos) da consulta de resultados temporários. O parâmetro interno `origem=salvo` impede a substituição por outra exploração da mesma versão, inclusive quando o perfil solicitado não está disponível. Conclusão do questionário, QR e navegação genérica mantêm a prioridade anterior.
+- Atualizado cache de `script.js` e `resultado-v3.js`; acrescentados quatro testes de regressão e documentado o contrato de navegação. Aprovação pendente.
+
 ### 2026-11-30 — Avaliação das melhorias opcionais (20 e 21)
 
 - Adiada a modularização de `resultado-v3.js` (20): benefício de manutenção futura reconhecido, sem necessidade imediata que justifique uma refatoração ampla antes do lançamento.

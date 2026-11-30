@@ -564,13 +564,13 @@
     if (versao === 3 && perfilAntigo) {
       const link = document.createElement("a");
       link.className = "secondary-button";
-      link.href = `resultado.html?versao=${perfilAntigo.versao}`;
+      link.href = `resultado.html?versao=${perfilAntigo.versao}&origem=salvo`;
       link.textContent = "Ver perfil anterior";
       acoes.appendChild(link);
     } else if (versao !== 3 && perfilV3) {
       const link = document.createElement("a");
       link.className = "secondary-button";
-      link.href = "resultado.html?versao=3";
+      link.href = "resultado.html?versao=3&origem=salvo";
       link.textContent = "Ver perfil mais recente";
       acoes.appendChild(link);
     }
@@ -710,7 +710,16 @@
     });
   }
 
-  function selecionarResultado(escolher, salvoAntigo, salvoV3) {
+  function selecionarResultado(escolher, salvoAntigo, salvoV3, origem = null) {
+    // Um pedido explícito de perfil salvo nunca substitui esse perfil por uma sessão.
+    if (origem === "salvo") {
+      if (escolher === "3") return salvoV3;
+      if (escolher === "2" || escolher === "1") {
+        return salvoAntigo && String(salvoAntigo.versao) === escolher ? salvoAntigo : null;
+      }
+      if (escolher === null) return salvoV3 || salvoAntigo;
+      return null;
+    }
     if (escolher === "3") return carregarSessao(3) || salvoV3;
     if (escolher === "2") return carregarSessao(2) || (salvoAntigo && salvoAntigo.versao === 2 ? salvoAntigo : null);
     if (escolher === "1") return carregarSessao(1) || (salvoAntigo && salvoAntigo.versao === 1 ? salvoAntigo : null);
@@ -736,12 +745,15 @@
 
   const salvoAntigo = carregarSalvo(CHAVE_ANTIGA, [1, 2]);
   const salvoV3 = carregarSalvo(CHAVE_V3, [3]);
-  const resultado = selecionarResultado(parametros.get("versao"), salvoAntigo, salvoV3);
+  const origem = parametros.get("origem");
+  const resultado = selecionarResultado(parametros.get("versao"), salvoAntigo, salvoV3, origem);
 
   if (!resultado) {
     statusEl.textContent = armazenamentoRestrito
       ? "O navegador restringiu o acesso ao armazenamento. Permita o armazenamento local e tente novamente. Nenhum dado foi apagado por esta página."
-      : "Nenhum resultado disponível. Conclua o questionário ou abra um perfil salvo neste navegador.";
+      : origem === "salvo"
+        ? "O perfil salvo solicitado não está disponível neste navegador. Nenhum resultado temporário foi usado como substituto."
+        : "Nenhum resultado disponível. Conclua o questionário ou abra um perfil salvo neste navegador.";
     const leitura = document.getElementById("overview-combination");
     if (leitura) leitura.textContent = "Conclua o questionário para visualizar a leitura das dimensões.";
     const orientacao = document.getElementById("overview-guidance");

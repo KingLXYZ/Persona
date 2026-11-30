@@ -76,8 +76,8 @@
     const botaoPrincipal = document.querySelector(".hero-content .primary-button");
     if (!botaoPrincipal) return;
 
-    // Direcionar explicitamente à versão correta evita exibir outra sessão.
-    botaoPrincipal.href = `resultado.html?versao=${perfil.version}`;
+    // Solicitar o perfil salvo, sem confundi-lo com uma tentativa temporária.
+    botaoPrincipal.href = `resultado.html?versao=${perfil.version}&origem=salvo`;
     const seta = document.createElement("span");
     seta.textContent = "→";
     seta.setAttribute("aria-hidden", "true");

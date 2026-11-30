@@ -12,6 +12,7 @@ Documento interno para orientar a refatoração. Registra os contratos técnicos
 - Progresso de tentativa em `sessionStorage['persona_progresso_v3']`: `version`, `totalPerguntas`, `revisaoInstrumento`, `revisoesPerguntas`, `atual`, `ordem`, `respostas`. Revisão incompatível não deve apagar silenciosamente a tentativa.
 - Resultado em `sessionStorage['persona_resultado_v3']`: `version: 3`, `revisaoInstrumento`, `totalPerguntas: 30`, `scores` (objeto com as cinco dimensões). A leitura de resultados pode acrescentar `historicoId`; perfis importados podem incluir `salvoEm`. Após gravar resultado, limpar o progresso e navegar para `resultado.html?versao=3`.
 - Preservar navegação, seleção por teclado, acessibilidade, layout e compatibilidade com `resultado-v3.js` e `persona-historico.js`.
+- Acesso explícito a perfil salvo usa `resultado.html?versao=<n>&origem=salvo`, sem substituir um perfil ausente por dados temporários. A conclusão do questionário, a visualização de QR importado e a navegação genérica mantêm a prioridade anterior.
 
 ## Armazenamento e compatibilidade
 
