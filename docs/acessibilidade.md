@@ -57,3 +57,23 @@ Reexecutar testes automatizados e verificar teclado, foco, leitor de tela, zoom,
 Este complemento não altera a matriz de evidências original da correção 08 nem constitui uma nova auditoria integral. As melhorias posteriores registradas no [CHANGELOG](../CHANGELOG.md) incluem atalhos de navegação, ajustes em conteúdo horizontal, navegação interna numerada e responsiva na metodologia e nos resultados (14.1 e 14.2), padronização das cores (15) e transferência de estilos estáticos para CSS (17). O mantenedor confirmou as verificações de regressão dessas etapas. A correção 18 acrescentou avisos de indisponibilidade da revisão e preservação dos dados históricos, com testes automatizados de inicialização e histórico.
 
 Na próxima revisão, verificar especialmente foco visível, links de salto, navegação por teclado e leitor de tela, zoom e reflow, redução de movimento, contraste, tamanho de alvos, diálogos, seleção de alternativas, barras acessíveis e avisos de registros históricos. As páginas e o Google Forms devem ser avaliados separadamente quando necessário. Critérios anteriormente marcados P permanecem pontos de investigação; os testes automatizados Node.js não demonstram conformidade WCAG.
+
+
+## Auditoria final — etapa 6 (30/11/2026)
+
+Base de código inspecionada: `5095f3e3582812cd8bf63e479bbff3c0891e301f`. Foram confirmadas pelo responsável as 12 verificações direcionadas A11Y-F01 a A11Y-F12: navegação por teclado nas cinco páginas, links de salto, alternativas por setas/Enter/Espaço, foco entre perguntas, leitura assistiva do questionário e dos resultados, acordeões e atalhos, diálogo QR e retorno do foco, zoom de 200% e 400%, pausa e movimento reduzido, anúncios de estados e operação do formulário externo por teclado.
+
+Somadas às 178 verificações da correção 08, são 190 verificações manuais aprovadas em duas etapas, incluindo regressões de recursos já avaliados. As cinco páginas obtiveram 100/100 na categoria de acessibilidade do Lighthouse nas execuções apresentadas pelo responsável.
+
+Contraste calculado por amostragem das variáveis CSS (razões aproximadas):
+
+| Combinação | Razão |
+|---|---:|
+| Texto principal sobre fundo | 18,06:1 |
+| Texto secundário sobre superfície | 8,33:1 |
+| Destaque roxo sobre fundo | 7,30:1 |
+| Texto sobre botão roxo | 7,09:1 |
+| Borda interativa sobre superfície | 3,45:1 |
+| Indicador de foco sobre superfície | 10,19:1 |
+
+Nenhuma alteração funcional foi necessária. Encerramento interno da etapa 6, sem certificação ou declaração formal de conformidade WCAG. A matriz original e seus critérios P permanecem preservados; não houve auditoria independente, cobertura exaustiva de tecnologias assistivas ou nova avaliação individual de todos os critérios. O Google Forms permanece externo e sujeito a alterações.
