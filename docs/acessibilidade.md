@@ -51,3 +51,9 @@ F = evidência favorável nos testes ou inspeções realizados; N = aparentement
 ## Manutenção
 
 Reexecutar testes automatizados e verificar teclado, foco, leitor de tela, zoom, reflow, contraste, redução de movimento, histórico e QR após mudanças relevantes. Usar ambiente isolado para testes destrutivos. O Google Forms é externo e pode mudar independentemente do Persona; sua interface foi testada pelo responsável, sem garantia permanente. Manter os critérios P como pontos de revisão futura, especialmente antes de qualquer declaração pública de conformidade. A acessibilidade não altera o caráter experimental do questionário.
+
+## Complemento de manutenção — 30/11/2026
+
+Este complemento não altera a matriz de evidências original da correção 08 nem constitui uma nova auditoria integral. As melhorias posteriores registradas no [CHANGELOG](../CHANGELOG.md) incluem atalhos de navegação, ajustes em conteúdo horizontal, navegação interna numerada e responsiva na metodologia e nos resultados (14.1 e 14.2), padronização das cores (15) e transferência de estilos estáticos para CSS (17). O mantenedor confirmou as verificações de regressão dessas etapas. A correção 18 acrescentou avisos de indisponibilidade da revisão e preservação dos dados históricos, com testes automatizados de inicialização e histórico.
+
+Na próxima revisão, verificar especialmente foco visível, links de salto, navegação por teclado e leitor de tela, zoom e reflow, redução de movimento, contraste, tamanho de alvos, diálogos, seleção de alternativas, barras acessíveis e avisos de registros históricos. As páginas e o Google Forms devem ser avaliados separadamente quando necessário. Critérios anteriormente marcados P permanecem pontos de investigação; os testes automatizados Node.js não demonstram conformidade WCAG.

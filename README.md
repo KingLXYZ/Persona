@@ -2,11 +2,51 @@
 
 Ferramenta **experimental** de autoconhecimento publicada no GitHub Pages. Os resultados não são diagnóstico psicológico nem avaliação psicométrica validada.
 
+**Acesse:** [Persona no GitHub Pages](https://kinglxyz.github.io/Persona/).
+
+## Funcionalidades
+
+- Questionário de 30 afirmações em cinco dimensões próprias: social, cognitiva, decisória, organizacional e comportamental. Respostas de 1 a 5, uma questão por vez, com retomada do progresso na mesma sessão.
+- Resultados exploratórios, perfil de demonstração e salvamento opcional de explorações; preservação de registros anteriores com avisos de compatibilidade.
+- Minha Jornada: consulta, recuperação de registros inválidos com cópia de segurança, exclusão seletiva e transferência voluntária por QR Code.
+- Cartões PNG gerados localmente, nos formatos completo e resumido; compartilhamento nativo quando suportado, com alternativa de download.
+- Metodologia pública, recursos de acessibilidade e formulário externo de feedback.
+
+## Tecnologias e estrutura
+
+Site estático em HTML, CSS e JavaScript clássico, sem servidor de aplicação próprio, cadastro, banco de dados remoto ou etapa de build obrigatória. Fontes locais com licenças em [fonts/](fonts/README.md); biblioteca QR local com licença MIT no cabeçalho de `persona-qr-lib.js`.
+
+| Arquivo ou grupo | Responsabilidade |
+| --- | --- |
+| `index.html`, `script.js`, `home-dimensoes.js`, `home.css` | Home, perfil salvo, movimento e cartões de dimensões. |
+| `quiz.html`, `quiz.css`, `quiz-*.js` | Questionário, banco de itens, cálculo, persistência, interface e controle. |
+| `resultado.html`, `resultado.css`, `resultado-v3.js` | Interpretação, exibição, salvamento e controles dos resultados. |
+| `minha-jornada.html`, `minha-jornada.css`, `minha-jornada.js` | Histórico, consulta, exclusão e recuperação. |
+| `metodologia.html`, `metodologia.css` | Fundamentação, limites e privacidade. |
+| `persona-revisoes.js` | Revisão metodológica global compartilhada. |
+| `persona-historico.js`, `persona-qr.js`, `persona-qr-lib.js`, `persona-qr.css` | Persistência local e transferência de perfis. |
+| `persona-compartilhamento.js` | Geração e exportação local de cartões. |
+| `style.css`, `fonts.css`, `persona-interface.css`, `persona-interface.js` | Identidade visual, fontes e interface compartilhada. |
+| `tests/`, `.github/workflows/testes.yml` | Testes Node.js e integração contínua. |
+| `docs/`, `CHANGELOG.md` | Documentação e histórico de mudanças. |
+
+Inventário em 30/11/2026, após a correção 18: cinco páginas HTML, oito folhas CSS, 14 módulos JavaScript próprios e uma biblioteca JavaScript de terceiros; 11 arquivos de testes.
+
+## Executar localmente
+
+Clone ou baixe o repositório e execute na raiz com Python 3 instalado:
+
+```sh
+python -m http.server 8000
+```
+
+Abra `http://localhost:8000/` no navegador. Use um servidor local em vez de abrir os HTML por `file://`, pois políticas de segurança e armazenamento podem se comportar de modo diferente. O armazenamento do ambiente local é separado do site publicado. O compartilhamento nativo e a transferência entre dispositivos dependem do navegador e do endereço acessível ao destinatário.
+
 ## Dados e privacidade
 
 As respostas são processadas no navegador. Durante o preenchimento, o `sessionStorage` guarda temporariamente as respostas individuais, a ordem das perguntas, a posição atual e metadados técnicos de revisão para permitir retomar a tentativa. Ao concluir o questionário, esse progresso é removido, e as cinco pontuações permanecem temporariamente na sessão para exibir o resultado. Os dados de sessão normalmente deixam de estar disponíveis quando a sessão da aba termina, mas o comportamento de restauração varia conforme o navegador. Salvar um perfil no `localStorage` é opcional e não inclui as respostas individuais. Em **Minha jornada → Apagar todos os dados deste navegador**, o visitante pode apagar os dados do PERSONA conhecidos pelo aplicativo (perfil principal, histórico e resultados temporários). Isso não remove cópias em outros dispositivos.
 
-A transferência por QR Code codifica as pontuações num link; **não há criptografia ou verificação criptográfica de autenticidade**. Links e imagens de QR devem ser compartilhados apenas de forma privada. A importação exige confirmação explícita.
+A transferência por QR Code codifica ID do registro, versão, data, cinco pontuações e revisão metodológica (quando conhecida) no fragmento de um link; **não há criptografia ou verificação criptográfica de autenticidade**. Links e imagens de QR devem ser compartilhados apenas de forma privada. A importação exige confirmação explícita e registra a exploração no histórico sem substituir automaticamente o perfil principal. Cartões exportados também contêm informações do resultado: compartilhe-os conscientemente. O formulário de feedback é hospedado pelo Google Forms e está sujeito às políticas do serviço externo.
 
 Projetos sob a mesma origem `kinglxyz.github.io` podem compartilhar o armazenamento local do navegador. Não armazene senhas nem segredos no localStorage.
 
@@ -30,7 +70,7 @@ Com Node.js instalado, execute na raiz do repositório:
 node --test tests/*.test.cjs
 ```
 
-A suíte contém testes de perguntas, pontuação, progresso, navegação, falhas de inicialização e recuperação do histórico. Os testes de navegação extraem funções do controlador e podem precisar de atualização se essas funções forem movidas. Ainda não existe teste automatizado de ponta a ponta para a interface no navegador.
+A suíte abrange perguntas, pontuação, progresso, navegação, inicialização, armazenamento de resultados, recuperação do histórico, exclusão seletiva, QR Code, compartilhamento, cache e revisões. Em 30/11/2026, a execução [nº 105](https://github.com/KingLXYZ/Persona/actions/runs/46531783193) aprovou 50 testes (0 falhas) no Pull Request #5; a correção 18 também recebeu 12 verificações de regressão confirmadas pelo mantenedor. O GitHub Actions utiliza Node.js 22, verifica a sintaxe dos arquivos JavaScript e executa a suíte em pushes para main, pull requests e acionamentos manuais. Os testes de navegação extraem funções do controlador e podem precisar de atualização se essas funções forem movidas. Ainda não existe teste automatizado de ponta a ponta para a interface no navegador.
 
 ## Testes manuais recomendados antes da publicação
 
@@ -45,3 +85,11 @@ Scripts antigos não referenciados foram retirados em etapas anteriores; o hist�
 ## Acessibilidade
 
 O registro da auditoria interna, das evidências e das limitações está em [`docs/acessibilidade.md`](docs/acessibilidade.md). O encerramento da correção 08 não constitui declaração formal de conformidade WCAG.
+
+## Documentos complementares
+
+- [Referência técnica e contratos do questionário](docs/referencia-questionario.md).
+- [Auditoria metodológica — registro histórico](docs/auditoria-metodologica.md).
+- [Plano histórico de integração e compartilhamento](docs/plano-integracao-questionario-compartilhamento.md).
+
+Os números de revisão metodológica, formatos de armazenamento e parâmetros de cache são internos; não equivalem à versão pública do produto. Antes de publicar, incrementar `?v=` dos recursos alterados em todas as páginas que os referenciam e conferir os testes. Mudanças apenas em Markdown não exigem incremento de cache.
