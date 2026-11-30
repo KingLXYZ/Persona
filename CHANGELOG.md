@@ -13,7 +13,8 @@ Reservado para alterações futuras, ainda não incluídas em um lançamento ide
 ### 2026-11-30 — Separação de estilos estáticos (correção 17)
 
 - Transferidas 36 atribuições fixas de estilo de `script.js` e `resultado-v3.js` para as folhas `home.css` e `resultado.css`, mantendo valores, estados, regras responsivas e estrutura de interação.
-- Preservadas as três larguras dinâmicas dos indicadores e da barra de progresso, assim como a geração local de cartões e a biblioteca de QR Code. Cache atualizado na Home e nos resultados; testes pendentes de confirmação.
+- Preservadas as três larguras dinâmicas dos indicadores e da barra de progresso, assim como a geração local de cartões e a biblioteca de QR Code. Cache atualizado na Home e nos resultados.
+- Aprovados 44 testes automatizados no Pull Request #4 e doze testes de regressão confirmados pelo responsável após a integração à `main`, incluindo compartilhamento, responsividade, estilos dinâmicos, GitHub Actions e GitHub Pages. Correção 17 encerrada.
 
 ### 2026-11-30 — Padronização da formatação (correção 16)
 
