@@ -13,7 +13,8 @@ Reservado para alterações futuras, ainda não incluídas em um lançamento ide
 ### 2026-11-30 — Auditoria final: acesso explícito ao perfil salvo
 
 - Diferenciado o acesso ao perfil salvo (Home e links entre perfis salvos) da consulta de resultados temporários. O parâmetro interno `origem=salvo` impede a substituição por outra exploração da mesma versão, inclusive quando o perfil solicitado não está disponível. Conclusão do questionário, QR e navegação genérica mantêm a prioridade anterior.
-- Atualizado cache de `script.js` e `resultado-v3.js`; acrescentados quatro testes de regressão e documentado o contrato de navegação. Aprovação pendente.
+- Atualizado cache de `script.js` e `resultado-v3.js`; acrescentados quatro testes de regressão e documentado o contrato de navegação.
+- Aprovados 54 testes automatizados no Pull Request #7 e dez testes de regressão confirmados pelo responsável após a integração à `main`, incluindo distinção entre perfil salvo e resultado temporário, histórico, QR Code, compartilhamento, GitHub Actions e GitHub Pages. Correção encerrada; etapa 4 da auditoria final concluída.
 
 ### 2026-11-30 — Avaliação das melhorias opcionais (20 e 21)
 
