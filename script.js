@@ -90,10 +90,6 @@
 
     const acoes = document.createElement("div");
     acoes.className = "hero-actions";
-    acoes.style.display = "flex";
-    acoes.style.flexWrap = "wrap";
-    acoes.style.gap = "12px";
-    acoes.style.alignItems = "center";
     botaoPrincipal.replaceWith(acoes);
     acoes.append(botaoPrincipal, botaoRefazer);
 

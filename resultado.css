@@ -802,7 +802,17 @@
 
 
 /* Painel de compartilhamento recolhível. */
+.result-share {
+    margin-top: 32px;
+    padding: 26px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+}
 .result-share-details > summary {
+    font-size: 24px;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 4px 0;
     list-style: none;
     color: var(--text);
     display: flex;
@@ -830,6 +840,54 @@
     outline-offset: 5px;
     border-radius: 4px;
 }
+.result-share .result-share-description {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+.result-share .result-share-label {
+    display: block;
+    margin-top: 20px;
+}
+
+.result-share #persona-share-format {
+    display: block;
+    width: 100%;
+    max-width: 340px;
+    padding: 12px;
+    margin-top: 8px;
+    background: #171022;
+    color: #f7f4ff;
+    border: 1px solid #65478b;
+}
+
+.result-share .result-share-preview {
+    max-width: 280px;
+    margin-top: 22px;
+}
+
+.result-share .result-share-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.result-share .result-share-status {
+    color: var(--muted);
+    margin-top: 14px;
+}
+
+.result-share .result-share-preview > canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.result-share .result-share-content {
+    padding-top: 16px;
+}
+
 @media (max-width: 600px) {
     .result-share { padding: 18px !important; }
     .result-share-details > summary { font-size: 1.1875rem !important; }
