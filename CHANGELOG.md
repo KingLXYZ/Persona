@@ -10,6 +10,12 @@ O versionamento dos lançamentos do site será independente da revisão metodol�
 
 Reservado para alterações futuras, ainda não incluídas em um lançamento identificado. Quando definirmos a primeira versão formal, registraremos sua data e o conjunto de mudanças correspondente.
 
+### 2026-11-30 — Auditoria final: acessibilidade (etapa 6)
+
+- Inspeção dos recursos de acessibilidade das cinco páginas e cálculo amostral de seis combinações de contraste, todas acima dos mínimos de referência aplicáveis.
+- Confirmadas pelo responsável 12 verificações finais (A11Y-F01 a A11Y-F12), totalizando 190 verificações manuais aprovadas junto às 178 da correção 08, incluindo regressões. Registradas as pontuações Lighthouse de 100/100 em acessibilidade nas cinco páginas.
+- Complementado `docs/acessibilidade.md`, preservando a matriz de evidências e suas limitações. Nenhuma alteração funcional necessária; não constitui certificação WCAG. Etapa 6 encerrada.
+
 ### 2026-11-30 — Auditoria final: desempenho e responsividade (etapa 5)
 
 - Inspeção estática dos recursos, carregamento deferido de scripts, fontes WOFF2 locais, cache, animações e regras responsivas. Nenhuma alteração funcional necessária.
