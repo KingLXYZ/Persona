@@ -10,6 +10,12 @@ O versionamento dos lançamentos do site será independente da revisão metodol�
 
 Reservado para alterações futuras, ainda não incluídas em um lançamento identificado. Quando definirmos a primeira versão formal, registraremos sua data e o conjunto de mudanças correspondente.
 
+### 2026-11-30 — Auditoria final: desempenho e responsividade (etapa 5)
+
+- Inspeção estática dos recursos, carregamento deferido de scripts, fontes WOFF2 locais, cache, animações e regras responsivas. Nenhuma alteração funcional necessária.
+- Medições Lighthouse apresentadas pelo responsável: Home 100/100/100/100; Questionário 95/100/100/100; Resultados 94/100/100/100; Metodologia 99/100/100/100; Minha Jornada 94/100/100/100 (desempenho, acessibilidade, boas práticas e SEO, respectivamente). A primeira medição da Home com aviso de interferência de extensões foi substituída pela execução sem extensões. Média descritiva de desempenho: 96,4; demais categorias: 100. As capturas não incluem métricas individuais nem confirmam o modo Mobile/Desktop de todas as execuções; não constituem certificação WCAG nem medição de campo.
+- Oito verificações de responsividade confirmadas pelo responsável, incluindo larguras de 320, 390, 768, 1024, 1366 e 1920 px, orientação horizontal em celular e adaptação da prévia de compartilhamento e diálogo QR. Etapa 5 encerrada.
+
 ### 2026-11-30 — Auditoria final: acesso explícito ao perfil salvo
 
 - Diferenciado o acesso ao perfil salvo (Home e links entre perfis salvos) da consulta de resultados temporários. O parâmetro interno `origem=salvo` impede a substituição por outra exploração da mesma versão, inclusive quando o perfil solicitado não está disponível. Conclusão do questionário, QR e navegação genérica mantêm a prioridade anterior.
