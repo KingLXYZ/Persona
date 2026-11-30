@@ -10,6 +10,12 @@ O versionamento dos lançamentos do site será independente da revisão metodol�
 
 Reservado para alterações futuras, ainda não incluídas em um lançamento identificado. Quando definirmos a primeira versão formal, registraremos sua data e o conjunto de mudanças correspondente.
 
+### 2026-11-30 — Avaliação das melhorias opcionais (20 e 21)
+
+- Adiada a modularização de `resultado-v3.js` (20): benefício de manutenção futura reconhecido, sem necessidade imediata que justifique uma refatoração ampla antes do lançamento.
+- Adiada a centralização ampla das validações (21): as regras de pontuação são semelhantes, mas os contratos de datas, identificadores, revisões e formatos históricos têm diferenças que exigem cautela. A auditoria final deverá investigar essas diferenças e indicar correções pontuais se houver problemas concretos.
+- Decisões de adiamento aprovadas pelo responsável. Nenhuma alteração funcional realizada nesta avaliação.
+
 ### 2026-11-30 — Atualização da documentação técnica (correção 19)
 
 - Atualizados README, arquitetura e referência do questionário, com inventário de arquivos, dependências, revisão global, contratos de armazenamento, QR Code, execução local e cobertura de 50 testes automatizados.
