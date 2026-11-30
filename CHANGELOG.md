@@ -14,7 +14,8 @@ Reservado para alterações futuras, ainda não incluídas em um lançamento ide
 
 - Conferidas a estrutura de 30 itens, a distribuição de três itens diretos e três invertidos por dimensão, a fórmula de pontuação, as faixas interpretativas e as limitações científicas descritas na metodologia pública. O instrumento permanece experimental, sem validação psicométrica.
 - Atualizados README e arquitetura com os 54 testes aprovados no Pull Request #7, o contrato de navegação dos perfis salvos e os registros pertinentes da auditoria final. Complementada a seção de privacidade da metodologia com informações sobre o formulário externo de feedback.
-- Nenhuma alteração nas perguntas, cálculos, interpretações, scripts, estilos ou versões de cache. Validação da publicação pendente.
+- Nenhuma alteração nas perguntas, cálculos, interpretações, scripts, estilos ou versões de cache.
+- Aprovados 54 testes automatizados na execução nº 118 (Pull Request #8) e seis verificações documentais e de publicação confirmadas pelo responsável após integração à `main`. Etapa 7 encerrada.
 
 ### 2026-11-30 — Auditoria final: acessibilidade (etapa 6)
 
