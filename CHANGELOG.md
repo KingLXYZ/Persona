@@ -10,6 +10,13 @@ O versionamento dos lançamentos do site será independente da revisão metodol�
 
 Reservado para alterações futuras, ainda não incluídas em um lançamento identificado. Quando definirmos a primeira versão formal, registraremos sua data e o conjunto de mudanças correspondente.
 
+### 2026-11-30 — Auditoria final: bateria de testes e encerramento (etapa 8)
+
+- Confirmados 54 testes automatizados aprovados (0 falhas, 0 ignorados) na execução nº 120 do GitHub Actions e publicação nº 313 do GitHub Pages concluída com sucesso, ambos no commit `0d6f06b48d9dbcecf1f7f9676a5d132fabde3512`. Branch `main` protegida e sem pull requests abertos no momento da verificação.
+- Confirmadas pelo responsável 30 verificações manuais finais: experiência de novo visitante (6), questionário, pontuação e resultados (7), persistência, histórico e transferência (6), tratamento de falhas e privacidade (6), integridade técnica e publicação (5).
+- Encerradas as oito etapas da auditoria final e as 19 correções previstas como necessárias. Melhorias opcionais 20 e 21 permanecem adiadas por decisão do responsável. Nenhuma alteração funcional nesta etapa.
+- Parecer interno favorável à preparação do primeiro lançamento formal do Persona como ferramenta experimental de autorreflexão. Permanecem as limitações científicas, de acessibilidade, segurança, cobertura de testes e dependências externas já documentadas. Não constitui validação psicométrica, certificação de conformidade ou garantia de ausência de falhas. A identificação da versão pública e a criação da tag/release serão tratadas separadamente.
+
 ### 2026-11-30 — Auditoria final: documentação e metodologia (etapa 7)
 
 - Conferidas a estrutura de 30 itens, a distribuição de três itens diretos e três invertidos por dimensão, a fórmula de pontuação, as faixas interpretativas e as limitações científicas descritas na metodologia pública. O instrumento permanece experimental, sem validação psicométrica.
