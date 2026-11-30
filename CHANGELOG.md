@@ -13,7 +13,8 @@ Reservado para alterações futuras, ainda não incluídas em um lançamento ide
 ### 2026-11-30 — Atualização da documentação técnica (correção 19)
 
 - Atualizados README, arquitetura e referência do questionário, com inventário de arquivos, dependências, revisão global, contratos de armazenamento, QR Code, execução local e cobertura de 50 testes automatizados.
-- Complementada a documentação de acessibilidade sem alterar as evidências da correção 08; identificado o plano de integração como registro histórico. Preservada a auditoria metodológica original. Alterações exclusivamente documentais; validação pendente.
+- Complementada a documentação de acessibilidade sem alterar as evidências da correção 08; identificado o plano de integração como registro histórico. Preservada a auditoria metodológica original. Alterações exclusivamente documentais.
+- Aprovados 50 testes automatizados no Pull Request #6 e oito verificações de documentação e regressão confirmadas pelo responsável após a integração à `main`, incluindo GitHub Actions e GitHub Pages. Correção 19 encerrada.
 
 ### 2026-11-30 — Identificadores de revisão (correção 18)
 
