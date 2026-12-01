@@ -1,5 +1,7 @@
 # PERSONA
 
+**Versão do software: 1.0.0** · [Notas da versão](RELEASE_NOTES.md)
+
 Ferramenta **experimental** de autoconhecimento publicada no GitHub Pages. Os resultados não são diagnóstico psicológico nem avaliação psicométrica validada.
 
 **Acesse:** [Persona no GitHub Pages](https://kinglxyz.github.io/Persona/).
@@ -58,7 +60,7 @@ A CSP declarada como meta-tag tem limitações: por exemplo, a proteção `frame
 
 ## Histórico de alterações
 
-As mudanças relevantes do projeto e as convenções para futuros lançamentos estão registradas em [`CHANGELOG.md`](CHANGELOG.md). O histórico anterior ao versionamento formal não recebeu números de versão retroativos.
+As mudanças relevantes do projeto e as convenções para futuros lançamentos estão registradas em [`CHANGELOG.md`](CHANGELOG.md). O histórico anterior ao versionamento formal não recebeu números de versão retroativos. A versão 1.0.0 inaugura o versionamento formal do software; a data de publicação consta na GitHub Release correspondente.
 
 ## Arquitetura e testes automatizados
 
