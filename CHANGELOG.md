@@ -8,7 +8,11 @@ O versionamento dos lançamentos do site será independente da revisão metodol�
 
 ## [Não lançado]
 
-Reservado para alterações futuras, ainda não incluídas em um lançamento identificado. Quando definirmos a primeira versão formal, registraremos sua data e o conjunto de mudanças correspondente.
+Reservado para alterações futuras ainda não incluídas em um lançamento identificado.
+
+## [1.0.0] — Preparação em 2026-11-30
+
+Primeira versão estável do software, com instrumento experimental. Inclui o conjunto funcional desenvolvido antes do versionamento formal e as correções e auditorias registradas abaixo. A data efetiva de publicação é registrada na GitHub Release `v1.0.0`. Consulte [RELEASE_NOTES.md](RELEASE_NOTES.md) para funcionalidades, evidências e limitações.
 
 ### 2026-11-30 — Auditoria final: bateria de testes e encerramento (etapa 8)
 
