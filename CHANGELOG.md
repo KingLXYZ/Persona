@@ -10,6 +10,13 @@ O versionamento dos lançamentos do site será independente da revisão metodol�
 
 Reservado para alterações futuras ainda não incluídas em um lançamento identificado.
 
+### Encerramento do desenvolvimento inicial — 2026-11-30 (data local, Fortaleza)
+
+- Primeiro lançamento oficial confirmado pelo responsável na interface do GitHub: [PERSONA 1.0.0](https://github.com/KingLXYZ/Persona/releases/tag/v1.0.0), tag `v1.0.0`, identificada como Latest, associada ao commit `19578798649d7b262a9f417dd53cbd1568e66683`. A preparação e as verificações finais do lançamento ocorreram na virada de 30/11 para 01/12/2026 em UTC.
+- Confirmados 54 testes automatizados aprovados, sem falhas ou ignorados, na [execução nº 123](https://github.com/KingLXYZ/Persona/actions/runs/46542027263), e publicação nº 315 do GitHub Pages bem-sucedida no mesmo commit.
+- Cinco verificações pós-lançamento aprovadas conforme relato do responsável: Home, conclusão de exploração, resultados e histórico, arquivos ZIP/TAR.GZ da release e identificação da versão no README.
+- Encerrado o ciclo inicial de desenvolvimento. Nenhuma mudança funcional e nenhuma alteração da tag ou do artefato lançado; permanecem as limitações documentadas e as melhorias opcionais adiadas. A formatação Markdown das notas da release pode ser aprimorada separadamente, sem mudança do software.
+
 ## [1.0.0] — Preparação em 2026-11-30
 
 Primeira versão estável do software, com instrumento experimental. Inclui o conjunto funcional desenvolvido antes do versionamento formal e as correções e auditorias registradas abaixo. A data efetiva de publicação é registrada na GitHub Release `v1.0.0`. Consulte [RELEASE_NOTES.md](RELEASE_NOTES.md) para funcionalidades, evidências e limitações.
