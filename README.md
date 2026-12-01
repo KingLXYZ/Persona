@@ -2,7 +2,7 @@
 
 **Versão do software: 1.0.0** · [Notas da versão](RELEASE_NOTES.md)
 
-Ferramenta **experimental** de autoconhecimento publicada no GitHub Pages. Os resultados não são diagnóstico psicológico nem avaliação psicométrica validada.
+Ferramenta **experimental** de autoconhecimento publicada no GitHub Pages. Não é um teste psicológico validado. Consulte a [metodologia e os limites de interpretação](https://kinglxyz.github.io/Persona/metodologia.html#limites).
 
 **Acesse:** [Persona no GitHub Pages](https://kinglxyz.github.io/Persona/).
 
@@ -86,9 +86,12 @@ Scripts antigos não referenciados foram retirados em etapas anteriores; o hist�
 
 ## Acessibilidade
 
-O registro da auditoria interna, das evidências e das limitações está em [`docs/acessibilidade.md`](docs/acessibilidade.md). A correção 08 e a etapa 6 da auditoria final somaram 190 verificações manuais aprovadas pelo mantenedor, incluindo regressões. Nas execuções Lighthouse apresentadas pelo mantenedor, as cinco páginas obtiveram 100/100 em acessibilidade, boas práticas e SEO; o desempenho variou de 94 a 100 (média descritiva de 96,4). Oito verificações de responsividade também foram confirmadas. Esses resultados não constituem declaração formal de conformidade WCAG, medição de campo ou garantia de desempenho em todos os dispositivos. As condições e limitações estão registradas no CHANGELOG.
+O registro da auditoria interna, das evidências e das limitações está em [`docs/acessibilidade.md`](docs/acessibilidade.md). A correção 08 e a etapa 6 da auditoria final somaram 190 verificações manuais aprovadas pelo mantenedor, incluindo regressões. Nas execuções Lighthouse apresentadas pelo mantenedor, as cinco páginas obtiveram 100/100 em acessibilidade, boas práticas e SEO; o desempenho variou de 94 a 100 (média descritiva de 96,4). Oito verificações de responsividade também foram confirmadas. Esses resultados não constituem declaração formal de conformidade WCAG, medição de campo ou garantia de desempenho em todos os dispositivos. As condições e limitações estão registradas no [histórico de desenvolvimento](docs/historico-desenvolvimento.md).
 
 ## Documentos complementares
+
+- [Histórico de desenvolvimento e auditorias](docs/historico-desenvolvimento.md).
+- [Roadmap de manutenção](docs/roadmap.md).
 
 - [Referência técnica e contratos do questionário](docs/referencia-questionario.md).
 - [Auditoria metodológica — registro histórico](docs/auditoria-metodologica.md).

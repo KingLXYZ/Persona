@@ -1,6 +1,6 @@
 # Plano de integração — questionário revisado e compartilhamento
 
-Documento histórico de planejamento interno, preservado para rastreabilidade. As dependências e versões descritas abaixo correspondem ao momento do planejamento e não representam a configuração atual. Em 30/11/2026, o questionário revisado, os cartões de compartilhamento e os metadados de revisão já estão implementados. Para manutenção atual, consultar [arquitetura](arquitetura-questionario.md), [referência técnica](referencia-questionario.md) e [CHANGELOG](../CHANGELOG.md).
+Documento histórico de planejamento interno, preservado para rastreabilidade. As dependências e versões descritas abaixo correspondem ao momento do planejamento e não representam a configuração atual. Em 30/11/2026, o questionário revisado, os cartões de compartilhamento e os metadados de revisão já estão implementados. Para manutenção atual, consultar [arquitetura](arquitetura-questionario.md), [referência técnica](referencia-questionario.md) e [histórico de desenvolvimento](historico-desenvolvimento.md).
 
 ## Decisões confirmadas
 
