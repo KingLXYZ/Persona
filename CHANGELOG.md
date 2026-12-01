@@ -6,7 +6,7 @@ Mudanças relevantes para quem utiliza o software, organizadas por lançamento. 
 
 - Reorganizada a documentação do repositório para facilitar a consulta. Nenhuma mudança funcional.
 
-## [1.0.0] — 2026-11-30 (data local de Fortaleza)
+## [1.0.0] — 2026-11-30 
 
 [Primeiro lançamento oficial](https://github.com/KingLXYZ/Persona/releases/tag/v1.0.0).
 
