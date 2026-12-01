@@ -1,6 +1,6 @@
 # Arquitetura interna do questionário Persona
 
-Documentação técnica da estrutura atual do questionário experimental de 30 perguntas. Esta organização **não** implica validação psicométrica.
+Documentação técnica da estrutura atual do questionário experimental de 30 perguntas. Para os limites do instrumento, consultar a [metodologia pública](https://kinglxyz.github.io/Persona/metodologia.html#limites).
 
 ## Mapa dos arquivos
 

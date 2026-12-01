@@ -2,7 +2,7 @@
 
 Primeira versão estável do software, preparada em 30 de novembro de 2026 após a conclusão do desenvolvimento inicial e das oito etapas da auditoria final.
 
-O PERSONA é uma plataforma autoral experimental de autorreflexão e autoconhecimento. Seu questionário não possui validação psicométrica, não realiza diagnósticos e não substitui avaliação profissional. A versão 1.0.0 identifica o software, não uma validação científica ou a revisão do instrumento.
+O PERSONA é uma plataforma autoral experimental de autorreflexão e autoconhecimento. Seu questionário não é um teste psicológico validado. Consulte a [metodologia pública](https://kinglxyz.github.io/Persona/metodologia.html#limites). A versão 1.0.0 identifica o software, não a revisão do instrumento.
 
 **Acesse:** https://kinglxyz.github.io/Persona/
 
@@ -26,10 +26,10 @@ O PERSONA é uma plataforma autoral experimental de autorreflexão e autoconheci
 
 ## Limitações e continuidade
 
-O instrumento permanece experimental; suas faixas de interpretação são critérios internos, não normas psicométricas. As evidências de acessibilidade não constituem declaração formal de conformidade WCAG. O projeto não possui testes automatizados de ponta a ponta no navegador nem auditoria externa exaustiva de segurança. O armazenamento depende do navegador; o QR Code não é criptografado e o Google Forms é um serviço externo. Consulte a metodologia pública, o README e a documentação interna para detalhes.
+As limitações metodológicas estão descritas na página indicada acima. As evidências de acessibilidade não constituem declaração formal de conformidade WCAG. O projeto não possui testes automatizados de ponta a ponta no navegador nem auditoria externa exaustiva de segurança. O armazenamento depende do navegador; o QR Code não é criptografado e o Google Forms é um serviço externo. Consulte a metodologia pública, o README e a documentação interna para detalhes.
 
-As melhorias opcionais de modularização ampla de resultados e centralização de validações foram adiadas. Atualizações futuras devem preservar compatibilidade, acessibilidade e transparência metodológica.
+O [roadmap](docs/roadmap.md) registra possibilidades de manutenção futura. Os detalhes das decisões e auditorias estão no [histórico de desenvolvimento](docs/historico-desenvolvimento.md).
 
 ## Distribuição e versionamento
 
-Site estático no GitHub Pages. A tag prevista para esta versão é `v1.0.0`; a data efetiva e os arquivos da distribuição serão registrados na GitHub Release correspondente. O versionamento do software é independente da revisão metodológica, dos formatos de armazenamento e dos parâmetros de cache.
+Site estático no GitHub Pages. A [GitHub Release v1.0.0](https://github.com/KingLXYZ/Persona/releases/tag/v1.0.0) foi publicada em 30/11/2026 (data local de Fortaleza; 01/12/2026 em UTC), associada ao commit `19578798649d7b262a9f417dd53cbd1568e66683`. Cinco verificações pós-lançamento foram confirmadas pelo mantenedor. O versionamento do software é independente da revisão metodológica, dos formatos de armazenamento e dos parâmetros de cache.
